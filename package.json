@@ -1,0 +1,11 @@
+{
+  "name": "hello-node-docker",
+  "version": "1.0.0",
+  "description": "Simple Hello World Node.js app running in Docker",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
